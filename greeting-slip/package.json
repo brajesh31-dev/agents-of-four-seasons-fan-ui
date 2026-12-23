@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-greeting-slip",
+  "version": "0.1.0",
+  "description": "Compose a seasonal fictional greeting with live paper theme and local text download.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "greeting-slip.css",
+    "greeting-slip.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "greeting-slip"
+  }
+}
