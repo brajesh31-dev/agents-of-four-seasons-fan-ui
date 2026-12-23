@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-festival-invitations",
+  "version": "0.1.0",
+  "description": "Record sample festival invitations by fictional season, count accepted and filter selected season.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-invitations.css",
+    "festival-invitations.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "festival-invitations"
+  }
+}
