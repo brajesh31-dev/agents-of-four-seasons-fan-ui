@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-tea-table-map",
+  "version": "0.1.0",
+  "description": "Select fictional tea gathering places at a shared table and count open seats.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tea-table-map.css",
+    "tea-table-map.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "tea-table-map"
+  }
+}
