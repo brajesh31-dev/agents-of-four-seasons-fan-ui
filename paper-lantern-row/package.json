@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-paper-lantern-row",
+  "version": "0.1.0",
+  "description": "Arrange decorative paper lantern motifs by season and count repeating patterns; graphic only.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-lantern-row.css",
+    "paper-lantern-row.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "paper-lantern-row"
+  }
+}
