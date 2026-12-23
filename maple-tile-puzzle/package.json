@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-maple-tile-puzzle",
+  "version": "0.1.0",
+  "description": "Arrange a decorative four-tile maple print puzzle by swapping positions and checking the order.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "maple-tile-puzzle.css",
+    "maple-tile-puzzle.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "maple-tile-puzzle"
+  }
+}
