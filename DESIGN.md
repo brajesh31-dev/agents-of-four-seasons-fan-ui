@@ -1,0 +1,3 @@
+# Four-season botanical washi almanac
+
+Warm cream paper with cherry, summer green, autumn amber and frost lavender sectional accents. The first illustrated almanac chooses an actual Gregorian date or seasonal character card, validates a simple Northern Hemisphere month convention, updates the scenic portrait and month list, and supports undo and retained keyboard focus. Original fan-inspired peaceful seasonal gardens, paper crafts and festivals. Each control works independently, with meaningful keyboard behavior, responsive layouts and reduced-motion styles. No real gardening or weather prediction.
