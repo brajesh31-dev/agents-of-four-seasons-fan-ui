@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-season-border-print",
+  "version": "0.1.0",
+  "description": "Adjust decorative washi paper border motif and scale, preview actual CSS pattern.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "season-border-print.css",
+    "season-border-print.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "season-border-print"
+  }
+}
