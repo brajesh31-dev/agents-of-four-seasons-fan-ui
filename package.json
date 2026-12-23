@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/agents-of-four-seasons-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional four-season botanical washi almanac components inspired by Agents of the Four Seasons: Dance of Spring, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "season-leaf-almanac",
+    "month-page",
+    "date-distance",
+    "season-page-order",
+    "greeting-slip",
+    "season-time-blocks",
+    "festival-invitations",
+    "blossom-color-cards",
+    "leaf-silhouette",
+    "autumn-leaf-sort",
+    "snowflake-drawing",
+    "garden-paper-plan",
+    "pressed-print-scrapbook",
+    "paper-lantern-row",
+    "tea-table-map",
+    "craft-table-labels",
+    "seasonal-market-cards",
+    "festival-program",
+    "gift-ribbon-wrap",
+    "petal-medallion",
+    "washi-swatches",
+    "maple-tile-puzzle",
+    "winter-paper-fold",
+    "season-border-print",
+    "almanac-bookmarks"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "seasonal-almanac",
+    "botanical-print",
+    "paper-puzzles",
+    "accessibility"
+  ]
+}
