@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-season-page-order",
+  "version": "0.1.0",
+  "description": "Rearrange four printed season pages into a chosen almanac sequence and validate the traditional cycle.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "season-page-order.css",
+    "season-page-order.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "season-page-order"
+  }
+}
