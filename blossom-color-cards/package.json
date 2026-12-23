@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-blossom-color-cards",
+  "version": "0.1.0",
+  "description": "Arrange fictional blossom print colors and count each selected shade; undo stamps.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "blossom-color-cards.css",
+    "blossom-color-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "blossom-color-cards"
+  }
+}
