@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-season-time-blocks",
+  "version": "0.1.0",
+  "description": "Assign fictional festival hours to four activities within a shared daily time budget.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "season-time-blocks.css",
+    "season-time-blocks.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "season-time-blocks"
+  }
+}
