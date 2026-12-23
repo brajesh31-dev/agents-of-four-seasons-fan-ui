@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-gift-ribbon-wrap",
+  "version": "0.1.0",
+  "description": "Preview a decorative washi gift-wrap layout by changing paper and ribbon season colors.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gift-ribbon-wrap.css",
+    "gift-ribbon-wrap.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "gift-ribbon-wrap"
+  }
+}
