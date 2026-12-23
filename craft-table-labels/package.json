@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-craft-table-labels",
+  "version": "0.1.0",
+  "description": "Create printable fictional festival craft table labels, prevent duplicate names and remove labels.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "craft-table-labels.css",
+    "craft-table-labels.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "craft-table-labels"
+  }
+}
