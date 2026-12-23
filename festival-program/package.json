@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-festival-program",
+  "version": "0.1.0",
+  "description": "Create a fictional schedule program with named activities and start times, sorted chronologically and exportable.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-program.css",
+    "festival-program.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "festival-program"
+  }
+}
