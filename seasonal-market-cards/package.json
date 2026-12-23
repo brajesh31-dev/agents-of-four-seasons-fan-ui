@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-seasonal-market-cards",
+  "version": "0.1.0",
+  "description": "Filter a fictional decorative market stationery catalog by season and count selected quantities.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "seasonal-market-cards.css",
+    "seasonal-market-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "seasonal-market-cards"
+  }
+}
