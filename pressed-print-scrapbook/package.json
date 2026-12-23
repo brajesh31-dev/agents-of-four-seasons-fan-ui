@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-pressed-print-scrapbook",
+  "version": "0.1.0",
+  "description": "Create a fictional botanical print scrapbook with title, motif and removable entries; no real plant collection advice.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pressed-print-scrapbook.css",
+    "pressed-print-scrapbook.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "pressed-print-scrapbook"
+  }
+}
