@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-garden-paper-plan",
+  "version": "0.1.0",
+  "description": "Assign decorative fictional flower motifs to square paper garden plots; move motifs and clear.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "garden-paper-plan.css",
+    "garden-paper-plan.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "garden-paper-plan"
+  }
+}
