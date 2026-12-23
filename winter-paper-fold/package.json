@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-winter-paper-fold",
+  "version": "0.1.0",
+  "description": "Preview a decorative folded paper card with adjustable flap angle using simple SVG geometry.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "winter-paper-fold.css",
+    "winter-paper-fold.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "winter-paper-fold"
+  }
+}
