@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-snowflake-drawing",
+  "version": "0.1.0",
+  "description": "Create a decorative symmetric paper snowflake by changing spoke count and branch length; no weather inference.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "snowflake-drawing.css",
+    "snowflake-drawing.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "snowflake-drawing"
+  }
+}
