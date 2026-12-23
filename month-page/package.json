@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-month-page",
+  "version": "0.1.0",
+  "description": "Navigate an actual month calendar and select a date from valid days, including leap-year February.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "month-page.css",
+    "month-page.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "month-page"
+  }
+}
