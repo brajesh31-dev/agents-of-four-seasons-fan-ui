@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-season-leaf-almanac",
+  "version": "0.1.0",
+  "description": "Choose a month or illustrated seasonal agent card. The selected scenic folio displays its matching date range and month list; verify the mock date and undo changes.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "season-leaf-almanac.css",
+    "season-leaf-almanac.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "season-leaf-almanac"
+  }
+}
