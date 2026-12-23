@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-petal-medallion",
+  "version": "0.1.0",
+  "description": "Design a decorative radial petal medallion with adjustable petal count and color.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "petal-medallion.css",
+    "petal-medallion.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "petal-medallion"
+  }
+}
