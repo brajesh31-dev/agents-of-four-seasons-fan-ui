@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-autumn-leaf-sort",
+  "version": "0.1.0",
+  "description": "Sort fictional illustrated leaf cards by printed color or number; filter the catalog.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "autumn-leaf-sort.css",
+    "autumn-leaf-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "autumn-leaf-sort"
+  }
+}
