@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/fourseasons-leaf-silhouette",
+  "version": "0.1.0",
+  "description": "Adjust a fictional decorative paper leaf outline, varying width and height, not plant identification.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "leaf-silhouette.css",
+    "leaf-silhouette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
+    "directory": "leaf-silhouette"
+  }
+}
