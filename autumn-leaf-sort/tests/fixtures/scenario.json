@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "component": "autumn-leaf-sort",
+  "scenario": "Filter Red, choose Number, Round print · Red · 1 first; restore All.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 PRINTS"
+    },
+    {
+      "kind": "text",
+      "selector": "#leaves .card:first-child",
+      "expected": "Maple print · Red · 4"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "Red"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 PRINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "Number"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#leaves .card:first-child",
+          "expected": "Round print · Red · 1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "Gold"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 PRINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#leaves .card",
+          "expected": "Star print · Gold · 7"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "All"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 PRINTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#leaves .card:first-child",
+          "expected": "Round print · Red · 1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "Name"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#leaves .card:first-child",
+          "expected": "Maple print · Red · 4"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
