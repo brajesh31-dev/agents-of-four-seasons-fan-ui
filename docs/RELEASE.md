@@ -35,3 +35,7 @@ See [TESTING](TESTING.md) and [DISTRIBUTION](DISTRIBUTION.md).
 ## Named original-code GitHub preview
 
 The original-code release workflow is manual and requires an explicit exact main commit SHA that has passed the source, archive and gallery gates. Review default CodeQL separately. Only 24 independently eligible original runtimes plus the umbrella may enter the GitHub registry. The workflow uses the repository token scoped to GitHub Packages and creates one named prerelease for each control and the umbrella, with archive, JSON evidence and checksum attachments. The archive evidence records the audited original runtime baseline and the exact release target commit. Verify actual public package association, tag and all attachment digests after the workflow. Do not rerun an already partially published release without reconciling actual published versions first. Public npm submission is deferred.
+
+## Verified release and package evidence
+
+The code-only release from exact source target `976dae63a5f7a62dca01bea87cd4ec2d3f603695` is live in GitHub Packages. All 25 public packages and 25 individually named prereleases (24 controls and umbrella) have been verified together with 75 release attachment hashes and sizes. The [exact inventory](STAGING-INVENTORY.md) records the package names, archive digests, source/installed test counts and 50 prepared public npm archives that have **not** been submitted. Direct CDN testing remains deferred. The original 25-control gallery and its fan-inspired artwork are separate from the code-only distribution.
