@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "date-distance",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "date-distance.js",
+    "style": "date-distance.css",
+    "art": "assets/date-distance.webp",
+    "sha256": {
+      "index.html": "562abcd7e913010f2253d04d11cb16008bf5be1ddde8616ebe30418e4ed24c72",
+      "date-distance.js": "83a764d380f2fac430c40e141f22e39cd64c80c1bfb549f72f1fd6b31a34d430",
+      "date-distance.css": "a56b26d303690b1789454eed82350d5548a5bd59dce48d7f8131dbfdcfe732e4"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-date-distance",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#start",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Date default 2026-06-01",
+      "markupAttributes": {
+        "id": "start",
+        "type": "date",
+        "value": "2026-06-01"
+      }
+    },
+    {
+      "selector": "#end",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Date default 2026-06-21",
+      "markupAttributes": {
+        "id": "end",
+        "type": "date",
+        "value": "2026-06-21"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#distance",
+      "domType": "HTMLParagraphElement",
+      "state": "Actual n days or invalid prompt",
+      "markupAttributes": {
+        "id": "distance",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Parse native start and end at UTC midnight by appending T00:00Z, subtract milliseconds /86400000 only when finite and end>=start. Equal dates 0 days, reversed/invalid/empty same Choose end on or after start message. Native input redraws; no submit/reset, status update or download. #summary remains empty. This is interval length, not inclusive date count.",
+  "boundary": "Fictional UTC arithmetic; no real booking, legal calendar or timezone scheduling."
+}
