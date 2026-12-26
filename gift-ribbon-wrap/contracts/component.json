@@ -1,0 +1,90 @@
+{
+  "component": "gift-ribbon-wrap",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-gift-ribbon-wrap",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "paper": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#efd1da",
+          "label": "Cherry"
+        },
+        {
+          "value": "#cce0bc",
+          "label": "Summer green"
+        },
+        {
+          "value": "#f1d1a1",
+          "label": "Maple"
+        },
+        {
+          "value": "#dcd9f1",
+          "label": "Frost"
+        }
+      ]
+    },
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#ad506e",
+          "label": "Rose"
+        },
+        {
+          "value": "#587c4e",
+          "label": "Green"
+        },
+        {
+          "value": "#b18848",
+          "label": "Gold"
+        },
+        {
+          "value": "#717aa1",
+          "label": "Lavender"
+        }
+      ]
+    },
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "5",
+        "max": "35",
+        "value": "15"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "wrap": {
+      "tag": "div",
+      "attributes": {
+        "class": "wrap"
+      }
+    },
+    "ribbon": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "gift-ribbon-wrap.js",
+  "illustration": "assets/gift-ribbon-wrap.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
