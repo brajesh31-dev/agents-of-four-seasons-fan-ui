@@ -1,0 +1,75 @@
+{
+  "component": "almanac-bookmarks",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-almanac-bookmarks",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "40",
+        "value": "Cherry garden"
+      }
+    },
+    "season": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Spring",
+          "label": "Spring"
+        },
+        {
+          "value": "Summer",
+          "label": "Summer"
+        },
+        {
+          "value": "Autumn",
+          "label": "Autumn"
+        },
+        {
+          "value": "Winter",
+          "label": "Winter"
+        }
+      ]
+    },
+    "page": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "200",
+        "value": "12"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "bookmarks": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "almanac-bookmarks.js",
+  "illustration": "assets/almanac-bookmarks.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
