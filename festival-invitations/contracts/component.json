@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "component": "festival-invitations",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "festival-invitations.js",
+    "style": "festival-invitations.css",
+    "art": "assets/festival-invitations.webp",
+    "sha256": {
+      "index.html": "d0905b33a382b09968a91185ad88ec1f39ee4a34c3925897aa6192c72ce4c150",
+      "festival-invitations.js": "cd6e665db01458a3b956d4c5f733cbca0455da5d04d6aff00d86ca17f1859868",
+      "festival-invitations.css": "1ecd6fbde411bb0f0cad54333906e435f510d43001f2fa2b23e61ad8452638fb"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-festival-invitations",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "event": "read on Save",
+      "behavior": "Name max40 trimmed, nonempty",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "40",
+        "value": "Hinagiku"
+      }
+    },
+    {
+      "selector": "#season",
+      "domType": "HTMLSelectElement",
+      "event": "read on Save",
+      "behavior": "Spring/Summer/Autumn/Winter",
+      "markupAttributes": {
+        "id": "season"
+      }
+    },
+    {
+      "selector": "#reply",
+      "domType": "HTMLSelectElement",
+      "event": "read on Save",
+      "behavior": "Accepted/Pending",
+      "markupAttributes": {
+        "id": "reply"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Upsert name+season",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#view",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "All or season",
+      "markupAttributes": {
+        "id": "view"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#invites",
+      "domType": "HTMLDivElement",
+      "state": "Visible literal name · season · reply cards",
+      "markupAttributes": {
+        "id": "invites",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "Accepted/visible ACCEPTED",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Empty local array. Save trims name, ignores blank, removes exact case-sensitive name+season duplicates and appends current name, season, reply; same name another season separate. Accepted/Pending only. View change filters All or selected season. Summary accepted/visible, not global when filtered. Blank still redraws. No actual invitation, deletion, reset, export or storage.",
+  "boundary": "Fictional names only; no actual RSVP, contact record, invitation, bookings or network."
+}
