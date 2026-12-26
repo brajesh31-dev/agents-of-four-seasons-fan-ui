@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "component": "petal-medallion",
+  "scenario": "radial twelve",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 PETALS"
+    },
+    {
+      "kind": "count",
+      "selector": "#flower ellipse",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 PETALS"
+        },
+        {
+          "kind": "count",
+          "selector": "#flower ellipse",
+          "expected": 12
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#color",
+        "value": "#587c4e"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 PETALS"
+        },
+        {
+          "kind": "count",
+          "selector": "#flower ellipse",
+          "expected": 12
+        },
+        {
+          "kind": "attribute",
+          "selector": "#flower ellipse:last-of-type",
+          "expected": "rotate(330 120 120)",
+          "name": "transform"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#flower ellipse:first-of-type",
+          "expected": "#587c4e",
+          "name": "fill"
+        },
+        {
+          "kind": "count",
+          "selector": "#flower circle",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 PETALS"
+        },
+        {
+          "kind": "count",
+          "selector": "#flower ellipse",
+          "expected": 3
+        }
+      ]
+    }
+  ]
+}
