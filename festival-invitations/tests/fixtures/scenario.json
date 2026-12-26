@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "component": "festival-invitations",
+  "scenario": "Save Paper club as accepted; change reply pending and save replaces pair; same name Summer is separate; filter Summer.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/0 ACCEPTED"
+    },
+    {
+      "kind": "count",
+      "selector": "#invites .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Paper club"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/1 ACCEPTED"
+        },
+        {
+          "kind": "text",
+          "selector": "#invites .card",
+          "expected": "Paper club · Spring · Accepted"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#reply",
+        "value": "Pending"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/1 ACCEPTED"
+        },
+        {
+          "kind": "count",
+          "selector": "#invites .card",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#season",
+        "value": "Summer"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/2 ACCEPTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#view",
+        "value": "Summer"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/1 ACCEPTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "   "
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/1 ACCEPTED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
