@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "component": "greeting-slip",
+  "scenario": "Select Spring and type Hello blooms; heading Spring greeting, 12 CHARS.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#heading",
+      "expected": "Winter greeting"
+    },
+    {
+      "kind": "text",
+      "selector": "#message",
+      "expected": "Warm wishes"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "11 CHARS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#season",
+        "value": "Spring"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#heading",
+          "expected": "Spring greeting"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Hello blooms"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#message",
+          "expected": "Hello blooms"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "<sample>"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#message",
+          "expected": "<sample>"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARS"
+        },
+        {
+          "kind": "text",
+          "selector": "#message",
+          "expected": ""
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
