@@ -1,0 +1,63 @@
+{
+  "component": "seasonal-market-cards",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-seasonal-market-cards",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "season": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Spring",
+          "label": "Spring"
+        },
+        {
+          "value": "Summer",
+          "label": "Summer"
+        },
+        {
+          "value": "Autumn",
+          "label": "Autumn"
+        },
+        {
+          "value": "Winter",
+          "label": "Winter"
+        }
+      ]
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "cards": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "seasonal-market-cards.js",
+  "illustration": "assets/seasonal-market-cards.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
