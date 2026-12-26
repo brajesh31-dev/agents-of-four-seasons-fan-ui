@@ -1,0 +1,50 @@
+{
+  "component": "petal-medallion",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-petal-medallion",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "count": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "14",
+        "value": "6"
+      }
+    },
+    "color": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#ad506e"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "flower": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 240 240",
+        "aria-label": "Decorative petal medallion"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "petal-medallion.js",
+  "illustration": "assets/petal-medallion.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
