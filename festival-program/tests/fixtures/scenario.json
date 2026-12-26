@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "component": "festival-program",
+  "scenario": "chronological order",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 EVENTS"
+    },
+    {
+      "kind": "count",
+      "selector": "#program > .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 EVENTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Garden cards"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#name",
+          "expected": "Garden cards"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#time",
+        "value": "09:30"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#time",
+          "expected": "09:30"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 EVENTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#program > .card:first-child strong",
+          "expected": "09:30 \u00b7 Garden cards"
+        },
+        {
+          "kind": "text",
+          "selector": "#program > .card:nth-child(2) strong",
+          "expected": "15:00 \u00b7 Paper craft"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#program > .card:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 EVENTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#program > .card strong",
+          "expected": "15:00 \u00b7 Paper craft"
+        }
+      ]
+    }
+  ]
+}
