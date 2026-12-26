@@ -48,5 +48,6 @@
     "botanical-print",
     "paper-puzzles",
     "accessibility"
-  ]
+  ],
+  "private": true
 }
