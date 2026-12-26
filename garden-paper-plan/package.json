@@ -15,5 +15,6 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/agents-of-four-seasons-fan-ui.git",
     "directory": "garden-paper-plan"
-  }
+  },
+  "private": true
 }
