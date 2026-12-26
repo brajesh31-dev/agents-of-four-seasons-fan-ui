@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "component": "almanac-bookmarks",
+  "scenario": "sorted fictional marks",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 BOOKMARKS"
+    },
+    {
+      "kind": "count",
+      "selector": "#bookmarks > .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BOOKMARKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Maple paper"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#title",
+          "expected": "Maple paper"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#season",
+        "value": "Autumn"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#season",
+          "expected": "Autumn"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#page",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#page",
+          "expected": "3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 BOOKMARKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#bookmarks > .card:first-child strong",
+          "expected": "Maple paper \u00b7 Autumn \u00b7 p. 3"
+        },
+        {
+          "kind": "text",
+          "selector": "#bookmarks > .card:nth-child(2) strong",
+          "expected": "Cherry garden \u00b7 Spring \u00b7 p. 12"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#page",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#page",
+          "expected": "0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 BOOKMARKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#bookmarks > .card:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BOOKMARKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#bookmarks > .card strong",
+          "expected": "Cherry garden \u00b7 Spring \u00b7 p. 12"
+        }
+      ]
+    }
+  ]
+}
