@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "winter-paper-fold",
+  "scenario": "height eighty green",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "FLAP 55 UNITS"
+    },
+    {
+      "kind": "attribute",
+      "selector": "#fold path",
+      "name": "d",
+      "expected": "M30 40 L120 95 L210 40 Z"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#height",
+        "value": "80"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "FLAP 80 UNITS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shade",
+        "value": "#e4e9d6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "FLAP 80 UNITS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#fold path",
+          "expected": "M30 40 L120 120 L210 40 Z",
+          "name": "d"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#fold rect",
+          "expected": "#e4e9d6",
+          "name": "fill"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#height",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "FLAP 20 UNITS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#fold path",
+          "name": "d",
+          "expected": "M30 40 L120 60 L210 40 Z"
+        }
+      ]
+    }
+  ]
+}
