@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-paper-plan",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-paper-plan.js",
+    "style": "garden-paper-plan.css",
+    "art": "assets/garden-paper-plan.webp",
+    "sha256": {
+      "index.html": "93ca4f79c4db393e11b3d9178c4354932452994b0be9c85d585542ed35439ef3",
+      "garden-paper-plan.js": "55d1128b000dcbeda983b396688850051bdbd54634db9b16d814ce37dcec8b19",
+      "garden-paper-plan.css": "9b76ae27d382d18603d805c253f0df02361714aafb78134fa1d6173f8a0f10f3"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-garden-paper-plan",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#motif",
+      "domType": "HTMLSelectElement",
+      "event": "read on Plot click",
+      "behavior": "Cherry/Hydrangea/Maple/Snow/Empty",
+      "markupAttributes": {
+        "id": "motif"
+      }
+    },
+    {
+      "selector": "#plots",
+      "domType": "HTMLDivElement",
+      "event": "generated click",
+      "behavior": "Six named plot buttons",
+      "markupAttributes": {
+        "id": "plots",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Empty all",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#plots",
+      "domType": "HTMLDivElement",
+      "state": "Six buttons with actual motif label and color",
+      "markupAttributes": {
+        "id": "plots",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n/6 FILLED",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Six Empty cells. Native select Cherry/Hydrangea/Maple/Snow/Empty. Plot click replaces motif (not swap/drag), redraw all six named buttons color/text, focus clicked index. Count nonempty /6. Empty clears single; Clear empties all. Duplicates allowed, no undo/export/storage.",
+  "boundary": "Decorative paper plan only, not gardening plan, horticulture advice or real plants."
+}
