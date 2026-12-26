@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "component": "maple-tile-puzzle",
+  "scenario": "solve swap pairs",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": ""
+    },
+    {
+      "kind": "text",
+      "selector": "#tiles > button:nth-child(1)",
+      "expected": "2"
+    },
+    {
+      "kind": "count",
+      "selector": "#tiles > button",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#tiles > button:nth-child(1)",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tiles > button:nth-child(1)",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#tiles > button:nth-child(3)",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(4)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#tiles > button:nth-child(3)",
+          "expected": "3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        },
+        {
+          "kind": "text",
+          "selector": "#tiles > button:nth-child(1)",
+          "expected": "1"
+        },
+        {
+          "kind": "text",
+          "selector": "#tiles > button:nth-child(4)",
+          "expected": "4"
+        },
+        {
+          "kind": "count",
+          "selector": "#tiles > button[aria-pressed=\"true\"]",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#tiles > button:nth-child(1)",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SOLVED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#tiles > button:nth-child(1)",
+          "expected": "2"
+        }
+      ]
+    }
+  ]
+}
