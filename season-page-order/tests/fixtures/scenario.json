@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "season-page-order",
+  "scenario": "Check initial TRY AGAIN; Up Spring, Up Autumn, Check MATCHED CYCLE; restore.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": ""
+    },
+    {
+      "kind": "count",
+      "selector": "#pages .row",
+      "expected": 4
+    },
+    {
+      "kind": "disabled",
+      "selector": "#pages .row:first-child button",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "TRY AGAIN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Up Spring"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#pages .row:first-child strong",
+          "expected": "Spring"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Up Autumn"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#pages .row:nth-child(3) strong",
+          "expected": "Autumn"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#check"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "MATCHED CYCLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#pages .row:first-child strong",
+          "expected": "Summer"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
