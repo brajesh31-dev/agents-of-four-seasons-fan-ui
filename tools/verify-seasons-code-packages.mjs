@@ -6,7 +6,12 @@ import zlib from 'node:zlib';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 import {spawn,spawnSync} from 'node:child_process';
-import {audit,variants,sha256,parseArgs,build,originalSources,packagePlans} from './build-seasons-code-packages.mjs';
+import {audit,variants,sha256,parseArgs,build,originalSources,packagePlans,markdownCell} from './build-seasons-code-packages.mjs';
+
+// Preserve Markdown table boundaries for backslashes and pipes in consumer-supplied values.
+assert.equal(markdownCell('a|b'),'a\\|b');
+assert.equal(markdownCell('a\\|b'),'a\\\\\\|b');
+assert.equal(markdownCell('a\\b\r\nc'),'a\\\\b  c');
 
 const sorted=arr=>[...arr].sort((a,b)=>a<b?-1:a>b?1:0);
 function readJson(p){return JSON.parse(fs.readFileSync(p,'utf8'));}
