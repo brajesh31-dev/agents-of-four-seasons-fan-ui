@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "component": "paper-lantern-row",
+  "scenario": "summer nine",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 SPRING MOTIFS"
+    },
+    {
+      "kind": "count",
+      "selector": "#lanterns > span",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Summer"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 SUMMER MOTIFS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "9"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 SUMMER MOTIFS"
+        },
+        {
+          "kind": "count",
+          "selector": "#lanterns > span",
+          "expected": 9
+        },
+        {
+          "kind": "attribute",
+          "selector": "#lanterns > span:nth-child(9)",
+          "expected": "Summer lantern 9",
+          "name": "aria-label"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SUMMER MOTIFS"
+        },
+        {
+          "kind": "count",
+          "selector": "#lanterns > span",
+          "expected": 2
+        }
+      ]
+    }
+  ]
+}
