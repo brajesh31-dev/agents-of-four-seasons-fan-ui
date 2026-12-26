@@ -225,3 +225,8 @@ Original code is attributed to Brajesh Kumar under the source [MIT license with 
 ## Original-code archive preparation
 
 The [reviewed distribution roster](tools/source-audit.json) contains 24 eligible original JS/CSS runtimes; the illustrated Season Leaf Almanac is retained in the source gallery only. The 25 original controls and their illustrated Pages gallery remain unchanged. Across three destinations, the original-code builder and offline verifier prepared 75 archives and independently matched 288 installed runtime files and 507 export resolutions. These are offline preparation results, not public npm submission or a public GitHub Packages claim. See [distribution](docs/DISTRIBUTION.md) and [release readiness](docs/RELEASE.md).
+
+
+## Verified original-code preview distribution
+
+25 public GitHub Packages and 25 named releases (24 eligible controls and umbrella) are available. All 75 release attachments match the expected SHA-256 digests and sizes. See the [exact archive inventory](docs/STAGING-INVENTORY.md), including 50 public npm archives prepared but not submitted. Source and installed-package tests passed, and the packaging utility security finding was fixed and re-scanned before release. The illustrated Season Leaf Almanac remains source-gallery-only.
