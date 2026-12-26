@@ -1,0 +1,55 @@
+{
+  "component": "festival-program",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-festival-program",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "value": "Paper craft",
+        "maxlength": "40"
+      }
+    },
+    "time": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "15:00"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "program": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "festival-program.js",
+  "illustration": "assets/festival-program.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
