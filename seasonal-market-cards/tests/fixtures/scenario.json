@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "component": "seasonal-market-cards",
+  "scenario": "hidden quantities",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 ITEMS"
+    },
+    {
+      "kind": "count",
+      "selector": "#cards > .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#cards > .card:first-child button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#cards > .card:first-child button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#season",
+        "value": "Autumn"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ITEMS"
+        },
+        {
+          "kind": "count",
+          "selector": "#cards > .card",
+          "expected": 1
+        },
+        {
+          "kind": "text",
+          "selector": "#cards > .card strong",
+          "expected": "Maple print \u00b7 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#cards > .card button:nth-of-type(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ITEMS"
+        },
+        {
+          "kind": "count",
+          "selector": "#cards > .card",
+          "expected": 1
+        }
+      ]
+    }
+  ]
+}
