@@ -1,0 +1,1251 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "repo": "brajesh31-dev/agents-of-four-seasons-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "020c46ccfaf11044eaba6969e9bf38eba622ed98c661440b0fb756b663ee7364",
+  "umbrellaBaseName": "agents-of-four-seasons-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "season-leaf-almanac",
+      "reasons": [
+        "CSS includes url(assets/season-leaf-almanac.webp), an excluded fan-inspired artwork dependency.",
+        "JavaScript contains named franchise character references. Original bytes are held, not rewritten or silently distributed."
+      ],
+      "sourceFiles": {
+        "season-leaf-almanac/season-leaf-almanac.js": "de304ec0a2c3d029e4a2acf16cffc5b0b8a285690411e32580f32204eb275135",
+        "season-leaf-almanac/season-leaf-almanac.css": "dc63a6c90e5e3f9f5f07bd9ed6acb1b8c5b25de63bbe6c5fd322c0c816947725"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "month-page",
+      "baseName": "fourseasons-month-page",
+      "description": "Navigate an actual month calendar and select a date from valid days, including leap-year February.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "calendar",
+          "element": "div"
+        },
+        {
+          "id": "selected",
+          "element": "p"
+        },
+        {
+          "id": "month",
+          "element": "input",
+          "type": "month",
+          "value": "2028-02"
+        },
+        {
+          "id": "prev",
+          "element": "button"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "month-page/month-page.js": "ad0aa08a5372f686c1f770b12cd9e865cf55075cb19155e0d8a4d25bd7cd396d",
+        "month-page/month-page.css": "b879e6f510120470e1d15030961f111129204c1555ea408d61c73913286501c0"
+      }
+    },
+    {
+      "slug": "date-distance",
+      "baseName": "fourseasons-date-distance",
+      "description": "Calculate the number of calendar days between two sample dates using UTC arithmetic.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "distance",
+          "element": "p"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "date",
+          "value": "2026-06-01"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "date",
+          "value": "2026-06-21"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "date-distance/date-distance.js": "83a764d380f2fac430c40e141f22e39cd64c80c1bfb549f72f1fd6b31a34d430",
+        "date-distance/date-distance.css": "a56b26d303690b1789454eed82350d5548a5bd59dce48d7f8131dbfdcfe732e4"
+      }
+    },
+    {
+      "slug": "season-page-order",
+      "baseName": "fourseasons-season-page-order",
+      "description": "Rearrange four printed season pages into a chosen almanac sequence and validate the traditional cycle.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pages",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "season-page-order/season-page-order.js": "d060e8653c44b8384b6c3372b032dc045dad2d56597e42af96782f856e459ab2",
+        "season-page-order/season-page-order.css": "52e6cc325c5aba3572d64871f83b3f9df2f3e4248afaaa7ba2a103c6830f74da"
+      }
+    },
+    {
+      "slug": "greeting-slip",
+      "baseName": "fourseasons-greeting-slip",
+      "description": "Compose a seasonal fictional greeting with live paper theme and local text download.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "paper",
+          "element": "div"
+        },
+        {
+          "id": "heading",
+          "element": "h2"
+        },
+        {
+          "id": "message",
+          "element": "p"
+        },
+        {
+          "id": "season",
+          "element": "select",
+          "options": [
+            {
+              "value": "Winter",
+              "selected": false
+            },
+            {
+              "value": "Spring",
+              "selected": false
+            },
+            {
+              "value": "Summer",
+              "selected": false
+            },
+            {
+              "value": "Autumn",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "maxlength": "200"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "greeting-slip/greeting-slip.js": "793eceea83fdbfabe6a7fe4a711f25f7043e61a2958bffef8a4010cf5216a03f",
+        "greeting-slip/greeting-slip.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+      }
+    },
+    {
+      "slug": "season-time-blocks",
+      "baseName": "fourseasons-season-time-blocks",
+      "description": "Assign fictional festival hours to four activities within a shared daily time budget.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "blocks",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "90",
+          "step": "15"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "90",
+          "step": "15"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "0",
+          "max": "90",
+          "step": "15"
+        },
+        {
+          "id": "d",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "0",
+          "max": "90",
+          "step": "15"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "season-time-blocks/season-time-blocks.js": "8278ccdc7e08e6aae2bfc3250ccaeb4f711a85fe5dc6d81259d51f6072705698",
+        "season-time-blocks/season-time-blocks.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+      }
+    },
+    {
+      "slug": "festival-invitations",
+      "baseName": "fourseasons-festival-invitations",
+      "description": "Record sample festival invitations by fictional season, count accepted and filter selected season.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "invites",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Guest A",
+          "maxlength": "40",
+          "note": "neutral example initial text; consumer supplies an ordinary fictional guest name"
+        },
+        {
+          "id": "season",
+          "element": "select",
+          "options": [
+            {
+              "value": "Spring",
+              "selected": false
+            },
+            {
+              "value": "Summer",
+              "selected": false
+            },
+            {
+              "value": "Autumn",
+              "selected": false
+            },
+            {
+              "value": "Winter",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "reply",
+          "element": "select",
+          "options": [
+            {
+              "value": "Accepted",
+              "selected": false
+            },
+            {
+              "value": "Pending",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "view",
+          "element": "select",
+          "options": [
+            {
+              "value": "All",
+              "selected": false
+            },
+            {
+              "value": "Spring",
+              "selected": false
+            },
+            {
+              "value": "Summer",
+              "selected": false
+            },
+            {
+              "value": "Autumn",
+              "selected": false
+            },
+            {
+              "value": "Winter",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-invitations/festival-invitations.js": "cd6e665db01458a3b956d4c5f733cbca0455da5d04d6aff00d86ca17f1859868",
+        "festival-invitations/festival-invitations.css": "1ecd6fbde411bb0f0cad54333906e435f510d43001f2fa2b23e61ad8452638fb"
+      }
+    },
+    {
+      "slug": "blossom-color-cards",
+      "baseName": "fourseasons-blossom-color-cards",
+      "description": "Arrange fictional blossom print colors and count each selected shade; undo stamps.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flowers",
+          "element": "div"
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "Pink",
+              "selected": false
+            },
+            {
+              "value": "White",
+              "selected": false
+            },
+            {
+              "value": "Peach",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "stamp",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "blossom-color-cards/blossom-color-cards.js": "8a337b3a2d8ec4ac557a98abecb8a3042b3e30259acefd2982f0048cefb6a010",
+        "blossom-color-cards/blossom-color-cards.css": "38eea20b616a16545883993b1df44c84eacc5fdb5325f08fbdf0dd731767f5d1"
+      }
+    },
+    {
+      "slug": "leaf-silhouette",
+      "baseName": "fourseasons-leaf-silhouette",
+      "description": "Adjust a fictional decorative paper leaf outline, varying width and height, not plant identification.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "leaf",
+          "element": "svg",
+          "viewbox": "0 0 260 200",
+          "aria-label": "Decorative paper leaf"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "55",
+          "min": "25",
+          "max": "100"
+        },
+        {
+          "id": "height",
+          "element": "input",
+          "type": "range",
+          "value": "70",
+          "min": "30",
+          "max": "90"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "leaf-silhouette/leaf-silhouette.js": "827c2ab2799ce88bfef0887d04a609810de05a12d38a4a6e39023245707c72e8",
+        "leaf-silhouette/leaf-silhouette.css": "52e6cc325c5aba3572d64871f83b3f9df2f3e4248afaaa7ba2a103c6830f74da"
+      }
+    },
+    {
+      "slug": "autumn-leaf-sort",
+      "baseName": "fourseasons-autumn-leaf-sort",
+      "description": "Sort fictional illustrated leaf cards by printed color or number; filter the catalog.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "leaves",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "All",
+              "selected": false
+            },
+            {
+              "value": "Amber",
+              "selected": false
+            },
+            {
+              "value": "Red",
+              "selected": false
+            },
+            {
+              "value": "Gold",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "Name",
+              "selected": false
+            },
+            {
+              "value": "Number",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "autumn-leaf-sort/autumn-leaf-sort.js": "8f7b96f35888d7cec54a0a9d8e627e544f96cbc44d90d5b78bb886057806fea1",
+        "autumn-leaf-sort/autumn-leaf-sort.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+      }
+    },
+    {
+      "slug": "snowflake-drawing",
+      "baseName": "fourseasons-snowflake-drawing",
+      "description": "Create a decorative symmetric paper snowflake by changing spoke count and branch length; no weather inference.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flake",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Decorative snowflake"
+        },
+        {
+          "id": "spokes",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "length",
+          "element": "input",
+          "type": "range",
+          "value": "22",
+          "min": "10",
+          "max": "38"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "snowflake-drawing/snowflake-drawing.js": "ac050e256d42b8cc531472e686710bf715fffc674f4cd7922609deee40b1f5bd",
+        "snowflake-drawing/snowflake-drawing.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+      }
+    },
+    {
+      "slug": "garden-paper-plan",
+      "baseName": "fourseasons-garden-paper-plan",
+      "description": "Assign decorative fictional flower motifs to square paper garden plots; move motifs and clear.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "plots",
+          "element": "div"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Cherry",
+              "selected": false
+            },
+            {
+              "value": "Hydrangea",
+              "selected": false
+            },
+            {
+              "value": "Maple",
+              "selected": false
+            },
+            {
+              "value": "Snow",
+              "selected": false
+            },
+            {
+              "value": "Empty",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-paper-plan/garden-paper-plan.js": "55d1128b000dcbeda983b396688850051bdbd54634db9b16d814ce37dcec8b19",
+        "garden-paper-plan/garden-paper-plan.css": "9b76ae27d382d18603d805c253f0df02361714aafb78134fa1d6173f8a0f10f3"
+      }
+    },
+    {
+      "slug": "pressed-print-scrapbook",
+      "baseName": "fourseasons-pressed-print-scrapbook",
+      "description": "Create a fictional botanical print scrapbook with title, motif and removable entries; no real plant collection advice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pages",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Spring walk",
+          "maxlength": "40"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Cherry print",
+              "selected": false
+            },
+            {
+              "value": "Fern print",
+              "selected": false
+            },
+            {
+              "value": "Maple print",
+              "selected": false
+            },
+            {
+              "value": "Snow print",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pressed-print-scrapbook/pressed-print-scrapbook.js": "3c355b159260f0fc63aada7b55600ea8f32d3971c2281338c7e4b82dc68fed4d",
+        "pressed-print-scrapbook/pressed-print-scrapbook.css": "a56b26d303690b1789454eed82350d5548a5bd59dce48d7f8131dbfdcfe732e4"
+      }
+    },
+    {
+      "slug": "paper-lantern-row",
+      "baseName": "fourseasons-paper-lantern-row",
+      "description": "Arrange decorative paper lantern motifs by season and count repeating patterns; graphic only.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lanterns",
+          "element": "div"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "Spring",
+              "selected": false
+            },
+            {
+              "value": "Summer",
+              "selected": false
+            },
+            {
+              "value": "Autumn",
+              "selected": false
+            },
+            {
+              "value": "Winter",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "2",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-lantern-row/paper-lantern-row.js": "75ae84bc0f3448f8a70348e9a0d1dd40df970d42f99d48ce16fbd9421affc1d7",
+        "paper-lantern-row/paper-lantern-row.css": "ac1c640df4238517ef20d12c25f597b292b42cb994cc7f277ff9e3d18558fe49"
+      }
+    },
+    {
+      "slug": "tea-table-map",
+      "baseName": "fourseasons-tea-table-map",
+      "description": "Select fictional tea gathering places at a shared table and count open seats.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "table",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tea-table-map/tea-table-map.js": "4edd6f881cbfd4602b3a1703b7e00d970c0385fe399a5cc57ef56cc8f239f586",
+        "tea-table-map/tea-table-map.css": "5d43f083cdd6c626d8ef57a7c390e0406db03527acd97f175c5c8b452c859e70"
+      }
+    },
+    {
+      "slug": "craft-table-labels",
+      "baseName": "fourseasons-craft-table-labels",
+      "description": "Create printable fictional festival craft table labels, prevent duplicate names and remove labels.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "labels",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Maple cards",
+          "maxlength": "40"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Amber",
+              "selected": false
+            },
+            {
+              "value": "Cherry",
+              "selected": false
+            },
+            {
+              "value": "Frost",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "craft-table-labels/craft-table-labels.js": "c9a52deff696c1cc6339fcb3643fc78958e09a9dd334544c1ac71f4529ccf0c1",
+        "craft-table-labels/craft-table-labels.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+      }
+    },
+    {
+      "slug": "seasonal-market-cards",
+      "baseName": "fourseasons-seasonal-market-cards",
+      "description": "Filter a fictional decorative market stationery catalog by season and count selected quantities.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cards",
+          "element": "div"
+        },
+        {
+          "id": "season",
+          "element": "select",
+          "options": [
+            {
+              "value": "All",
+              "selected": false
+            },
+            {
+              "value": "Spring",
+              "selected": false
+            },
+            {
+              "value": "Summer",
+              "selected": false
+            },
+            {
+              "value": "Autumn",
+              "selected": false
+            },
+            {
+              "value": "Winter",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "seasonal-market-cards/seasonal-market-cards.js": "d77e5e0eae51cf3f4662761d01e7f987c4e04b0795dd420328b612f2603f3d43",
+        "seasonal-market-cards/seasonal-market-cards.css": "1ecd6fbde411bb0f0cad54333906e435f510d43001f2fa2b23e61ad8452638fb"
+      }
+    },
+    {
+      "slug": "festival-program",
+      "baseName": "fourseasons-festival-program",
+      "description": "Create a fictional schedule program with named activities and start times, sorted chronologically and exportable.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "program",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Paper craft",
+          "maxlength": "40"
+        },
+        {
+          "id": "time",
+          "element": "input",
+          "type": "time",
+          "value": "15:00"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-program/festival-program.js": "22c9d6dad96d31127231b7dd01582afdc478c9ae77482e187a03fbd8701df26d",
+        "festival-program/festival-program.css": "a56b26d303690b1789454eed82350d5548a5bd59dce48d7f8131dbfdcfe732e4"
+      }
+    },
+    {
+      "slug": "gift-ribbon-wrap",
+      "baseName": "fourseasons-gift-ribbon-wrap",
+      "description": "Preview a decorative washi gift-wrap layout by changing paper and ribbon season colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "wrap",
+          "element": "div"
+        },
+        {
+          "id": "ribbon",
+          "element": "span"
+        },
+        {
+          "id": "paper",
+          "element": "select",
+          "options": [
+            {
+              "value": "#efd1da",
+              "selected": false
+            },
+            {
+              "value": "#cce0bc",
+              "selected": false
+            },
+            {
+              "value": "#f1d1a1",
+              "selected": false
+            },
+            {
+              "value": "#dcd9f1",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#ad506e",
+              "selected": false
+            },
+            {
+              "value": "#587c4e",
+              "selected": false
+            },
+            {
+              "value": "#b18848",
+              "selected": false
+            },
+            {
+              "value": "#717aa1",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "15",
+          "min": "5",
+          "max": "35"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "gift-ribbon-wrap/gift-ribbon-wrap.js": "ab249053f032985330fc76103f971a3327328467534a986914231ddca3e0cda9",
+        "gift-ribbon-wrap/gift-ribbon-wrap.css": "112669bba18778a750fd20d2ea646a1465bcfe0f7284829e22c749c11c51cb87"
+      }
+    },
+    {
+      "slug": "petal-medallion",
+      "baseName": "fourseasons-petal-medallion",
+      "description": "Design a decorative radial petal medallion with adjustable petal count and color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flower",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Decorative petal medallion"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "14"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#ad506e"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "petal-medallion/petal-medallion.js": "612f051cc91646f9b8582825add9a57f3df032ebb5b5a98e74e9e31d24cfda42",
+        "petal-medallion/petal-medallion.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+      }
+    },
+    {
+      "slug": "washi-swatches",
+      "baseName": "fourseasons-washi-swatches",
+      "description": "Arrange three seasonal ink swatches in a paper palette and compute their hexadecimal labels.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "palette",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#ad506e"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#587c4e"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "color",
+          "value": "#b18848"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "washi-swatches/washi-swatches.js": "00cf718b3ac0abb38af387c0a1ac407086f4a6b25ed8e4a66302379f7a439db0",
+        "washi-swatches/washi-swatches.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+      }
+    },
+    {
+      "slug": "maple-tile-puzzle",
+      "baseName": "fourseasons-maple-tile-puzzle",
+      "description": "Arrange a decorative four-tile maple print puzzle by swapping positions and checking the order.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "maple-tile-puzzle/maple-tile-puzzle.js": "0214b307dc78d288e70593f5843be3e13009fb96dca4f97b9db79444816e6e70",
+        "maple-tile-puzzle/maple-tile-puzzle.css": "2787e2b9460170a26125ba5d972198d9e248b387deec536d3e144ad76eb982c6"
+      }
+    },
+    {
+      "slug": "winter-paper-fold",
+      "baseName": "fourseasons-winter-paper-fold",
+      "description": "Preview a decorative folded paper card with adjustable flap angle using simple SVG geometry.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fold",
+          "element": "svg",
+          "viewbox": "0 0 240 200",
+          "aria-label": "Decorative card fold"
+        },
+        {
+          "id": "height",
+          "element": "input",
+          "type": "range",
+          "value": "55",
+          "min": "20",
+          "max": "100"
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "#dcd9f1",
+              "selected": false
+            },
+            {
+              "value": "#f2d9e0",
+              "selected": false
+            },
+            {
+              "value": "#e4e9d6",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "winter-paper-fold/winter-paper-fold.js": "21719df6a5ae27498b0b2042ac9ccdb8ea3872366e4399fe276fba97ed27b464",
+        "winter-paper-fold/winter-paper-fold.css": "a56b26d303690b1789454eed82350d5548a5bd59dce48d7f8131dbfdcfe732e4"
+      }
+    },
+    {
+      "slug": "season-border-print",
+      "baseName": "fourseasons-season-border-print",
+      "description": "Adjust decorative washi paper border motif and scale, preview actual CSS pattern.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "frame",
+          "element": "div"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Dots",
+              "selected": false
+            },
+            {
+              "value": "Stripes",
+              "selected": false
+            },
+            {
+              "value": "Checks",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "scale",
+          "element": "input",
+          "type": "range",
+          "value": "16",
+          "min": "8",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "season-border-print/season-border-print.js": "d71aa20316435c13e11b46f5ace51b35957362bdd689d327357c71af9ae8f0c5",
+        "season-border-print/season-border-print.css": "6331e106cf1a364576ca725d80667edd24d23896715e0a6d4bf3f370ca765be3"
+      }
+    },
+    {
+      "slug": "almanac-bookmarks",
+      "baseName": "fourseasons-almanac-bookmarks",
+      "description": "Add named almanac bookmarks by seasonal section and page number, sort and remove them.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bookmarks",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Cherry garden",
+          "maxlength": "40"
+        },
+        {
+          "id": "season",
+          "element": "select",
+          "options": [
+            {
+              "value": "Spring",
+              "selected": false
+            },
+            {
+              "value": "Summer",
+              "selected": false
+            },
+            {
+              "value": "Autumn",
+              "selected": false
+            },
+            {
+              "value": "Winter",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "almanac-bookmarks/almanac-bookmarks.js": "013d628321cbba98a88f8f3ece94033007549f0642c2cb962f6f33a73aa2c965",
+        "almanac-bookmarks/almanac-bookmarks.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM requirements describe native elements, IDs, option domains and neutral example initial values. Free-text defaults may be replaced in generated documentation to exclude protected character references. Archived JS/CSS bytes remain unchanged."
+}
