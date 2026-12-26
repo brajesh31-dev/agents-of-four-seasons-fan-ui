@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "component": "blossom-color-cards",
+  "scenario": "Stamp Pink then White; Undo removes White, count One and Pink remains.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 BLOSSOMS"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#flowers span",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#stamp"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BLOSSOMS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#flowers span:first-child",
+          "attribute": "aria-label",
+          "expected": "Pink blossom"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shade",
+        "value": "White"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#stamp"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 BLOSSOMS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#flowers span:last-child",
+          "attribute": "aria-label",
+          "expected": "White blossom"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BLOSSOMS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#flowers span:first-child",
+          "attribute": "aria-label",
+          "expected": "Pink blossom"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 BLOSSOMS"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
