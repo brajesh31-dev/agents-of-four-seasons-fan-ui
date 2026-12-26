@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "component": "month-page",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "month-page.js",
+    "style": "month-page.css",
+    "art": "assets/month-page.webp",
+    "sha256": {
+      "index.html": "151733bac6e3faa67df97356ea9951f90e7078125ae696d80f71951837ab388a",
+      "month-page.js": "ad0aa08a5372f686c1f770b12cd9e865cf55075cb19155e0d8a4d25bd7cd396d",
+      "month-page.css": "b879e6f510120470e1d15030961f111129204c1555ea408d61c73913286501c0"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-month-page",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#month",
+      "domType": "HTMLInputElement",
+      "event": "change",
+      "behavior": "Native month default 2028-02",
+      "markupAttributes": {
+        "id": "month",
+        "type": "month",
+        "value": "2028-02"
+      }
+    },
+    {
+      "selector": "#prev",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Previous month",
+      "markupAttributes": {
+        "id": "prev"
+      }
+    },
+    {
+      "selector": "#next",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Next month",
+      "markupAttributes": {
+        "id": "next"
+      }
+    },
+    {
+      "selector": "#calendar",
+      "domType": "HTMLDivElement",
+      "event": "generated click",
+      "behavior": "Day buttons choose actual selected date",
+      "markupAttributes": {
+        "id": "calendar",
+        "class": "grid"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "Number of days + DAYS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#calendar",
+      "domType": "HTMLDivElement",
+      "state": "Leading blank spans, actual day buttons",
+      "markupAttributes": {
+        "id": "calendar",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#selected",
+      "domType": "HTMLParagraphElement",
+      "state": "Choose a day or ISO date",
+      "markupAttributes": {
+        "id": "selected",
+        "class": "paper"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Native month 2028-02 defaults; Date.UTC(y,m,0) yields days and Date.UTC(y,m-1,1) first weekday. Render leading blank spans and valid day buttons. Choose day sets selected YYYY-MM-DD and redraws pressed state. Previous/next moves UTC month and clears selection; native month change also clears. Empty malformed input returns early, potentially leaving earlier grid. Date.UTC year 0–99 behavior means it is not an unlimited historical calendar.",
+  "boundary": "Local calendar example; no real scheduling, bookings or stored dates."
+}
