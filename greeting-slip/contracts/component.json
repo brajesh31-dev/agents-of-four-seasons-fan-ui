@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "component": "greeting-slip",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "greeting-slip.js",
+    "style": "greeting-slip.css",
+    "art": "assets/greeting-slip.webp",
+    "sha256": {
+      "index.html": "ff44532d294830a8d4b87b873f41273fa3e2a0701c7d18ab0e99c5156f1bafd8",
+      "greeting-slip.js": "793eceea83fdbfabe6a7fe4a711f25f7043e61a2958bffef8a4010cf5216a03f",
+      "greeting-slip.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-greeting-slip",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#season",
+      "domType": "HTMLSelectElement",
+      "event": "input",
+      "behavior": "Winter/Spring/Summer/Autumn",
+      "markupAttributes": {
+        "id": "season"
+      }
+    },
+    {
+      "selector": "#text",
+      "domType": "HTMLTextAreaElement",
+      "event": "input",
+      "behavior": "Warm wishes, maxlength200",
+      "markupAttributes": {
+        "id": "text",
+        "maxlength": "200"
+      }
+    },
+    {
+      "selector": "#export",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Local greeting.txt download",
+      "markupAttributes": {
+        "id": "export"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#paper",
+      "domType": "HTMLDivElement",
+      "state": "Seasonal background",
+      "markupAttributes": {
+        "id": "paper",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#heading",
+      "domType": "HTMLHeadingElement",
+      "state": "Season greeting",
+      "markupAttributes": {
+        "id": "heading"
+      }
+    },
+    {
+      "selector": "#message",
+      "domType": "HTMLParagraphElement",
+      "state": "Literal text",
+      "markupAttributes": {
+        "id": "message"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "UTF-16 length + CHARS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Native season default Winter, textarea Warm wishes with maxlength200. Input on either updates seasonal background, heading season + greeting, literal message via textContent and JS string.length (UTF-16 code units, not grapheme count). Download makes greeting.txt with heading followed by newline and actual message, text/plain Blob. String branch adds no extra trailing newline. Revokes object URL after 1s. Empty allowed, no submission or save.",
+  "boundary": "Only original fictional wording; no sending, recipient, personal data, protected quotes or external services. Local file can remain in downloads."
+}
