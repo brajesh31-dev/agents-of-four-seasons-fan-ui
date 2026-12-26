@@ -1,0 +1,62 @@
+{
+  "component": "craft-table-labels",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-craft-table-labels",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "value": "Maple cards",
+        "maxlength": "40"
+      }
+    },
+    "motif": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Amber",
+          "label": "Amber"
+        },
+        {
+          "value": "Cherry",
+          "label": "Cherry"
+        },
+        {
+          "value": "Frost",
+          "label": "Frost"
+        }
+      ]
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "labels": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "craft-table-labels.js",
+  "illustration": "assets/craft-table-labels.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
