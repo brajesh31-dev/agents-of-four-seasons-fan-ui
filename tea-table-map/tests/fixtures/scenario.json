@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "component": "tea-table-map",
+  "scenario": "reserve and release",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 SEATS OPEN"
+    },
+    {
+      "kind": "count",
+      "selector": "#table > button",
+      "expected": 8
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#table > button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 SEATS OPEN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#table > button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 SEATS OPEN"
+        },
+        {
+          "kind": "count",
+          "selector": "#table > button[aria-pressed=\"true\"]",
+          "expected": 2
+        },
+        {
+          "kind": "attribute",
+          "selector": "#table > button:nth-child(3)",
+          "expected": "Place 3 reserved",
+          "name": "aria-label"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#table > button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 SEATS OPEN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 SEATS OPEN"
+        },
+        {
+          "kind": "count",
+          "selector": "#table > button[aria-pressed=true]",
+          "expected": 0
+        }
+      ]
+    }
+  ]
+}
