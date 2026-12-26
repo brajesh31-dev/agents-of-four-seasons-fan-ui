@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "component": "date-distance",
+  "scenario": "Set end equal to start then earlier; verify 0 days and invalid prompt.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#distance",
+      "expected": "20 days"
+    },
+    {
+      "kind": "value",
+      "selector": "#start",
+      "expected": "2026-06-01"
+    },
+    {
+      "kind": "value",
+      "selector": "#end",
+      "expected": "2026-06-21"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "2026-06-01"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#distance",
+          "expected": "0 days"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "2026-05-01"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#distance",
+          "expected": "Choose end on or after start"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "2028-02-28"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "2028-03-01"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#distance",
+          "expected": "2 days"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#distance",
+          "expected": "Choose end on or after start"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
