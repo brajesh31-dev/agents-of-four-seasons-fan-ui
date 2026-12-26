@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "component": "snowflake-drawing",
+  "scenario": "Set8 spokes and branch30; verify eight SVG groups and exact text.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 SPOKES · 22 BRANCH"
+    },
+    {
+      "kind": "count",
+      "selector": "#flake g",
+      "expected": 6
+    },
+    {
+      "kind": "count",
+      "selector": "#flake circle",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#spokes",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 SPOKES · 22 BRANCH"
+        },
+        {
+          "kind": "count",
+          "selector": "#flake g",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 SPOKES · 30 BRANCH"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#flake g:first-of-type path",
+          "attribute": "d",
+          "expected": "M120 120 V25 M120 70 L90 40 M120 70 L150 40"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#spokes",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 SPOKES · 30 BRANCH"
+        },
+        {
+          "kind": "count",
+          "selector": "#flake g",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 SPOKES · 10 BRANCH"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
