@@ -51,3 +51,7 @@ node tools/verify-seasons-code-packages.mjs --source . --output /tmp/seasons-cod
 ```
 
 The three variants produce 75 archive files (24 controls and umbrella per destination): GitHub Packages under `@brajesh31-dev`, prepared public npm organization `@brajesh31-dev` and personal `@brajesh31`. The verification tests every installed JS/CSS byte, the actual exports and reproducible evidence. Component selector declarations stay in the source documentation. Packages contain original runtime JS/CSS plus the applicable license and generated consumer instructions; they are not custom elements, React components or standalone illustrated demos. The user deferred all public npm submissions and no reservation claim is made.
+
+## Verified release and package evidence
+
+The code-only release from exact source target `976dae63a5f7a62dca01bea87cd4ec2d3f603695` is live in GitHub Packages. All 25 public packages and 25 individually named prereleases (24 controls and umbrella) have been verified together with 75 release attachment hashes and sizes. The [exact inventory](STAGING-INVENTORY.md) records the package names, archive digests, source/installed test counts and 50 prepared public npm archives that have **not** been submitted. Direct CDN testing remains deferred. The original 25-control gallery and its fan-inspired artwork are separate from the code-only distribution.
