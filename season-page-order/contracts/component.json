@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "season-page-order",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "season-page-order.js",
+    "style": "season-page-order.css",
+    "art": "assets/season-page-order.webp",
+    "sha256": {
+      "index.html": "d08173f0fdeb23c6b15461c5062b25b7d59bc7bd742948120fef6967bc7f818e",
+      "season-page-order.js": "d060e8653c44b8384b6c3372b032dc045dad2d56597e42af96782f856e459ab2",
+      "season-page-order.css": "52e6cc325c5aba3572d64871f83b3f9df2f3e4248afaaa7ba2a103c6830f74da"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-season-page-order",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#pages",
+      "domType": "HTMLDivElement",
+      "event": "generated click",
+      "behavior": "Up season buttons",
+      "markupAttributes": {
+        "id": "pages",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#check",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Check exact order",
+      "markupAttributes": {
+        "id": "check"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore initial and clear summary",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#pages",
+      "domType": "HTMLDivElement",
+      "state": "Four ordered .row items",
+      "markupAttributes": {
+        "id": "pages",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "Empty, TRY AGAIN or MATCHED CYCLE",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Initial [Summer, Spring, Winter, Autumn], target [Spring, Summer, Autumn, Winter]. Up swaps with previous; first disabled. Redraw tries focus at moved index; if first now disabled focus may fail. Check explicitly compares exact array and sets MATCHED CYCLE or TRY AGAIN; moving after check does not clear previous summary. Reset restores initial and clears summary. No drag/drop or undo.",
+  "boundary": "Fictional sequence puzzle only, no actual ceremony, weather or external action."
+}
