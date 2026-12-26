@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "component": "craft-table-labels",
+  "scenario": "duplicate trimmed case",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 LABELS"
+    },
+    {
+      "kind": "count",
+      "selector": "#labels > .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 LABELS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "  MAPLE CARDS  "
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#name",
+          "expected": "  MAPLE CARDS  "
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Cherry"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#motif",
+          "expected": "Cherry"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 LABELS"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Enter a unique label"
+        },
+        {
+          "kind": "text",
+          "selector": "#labels > .card h3",
+          "expected": "Maple cards"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#labels > .card button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 LABELS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 LABELS"
+        },
+        {
+          "kind": "text",
+          "selector": "#labels > .card small",
+          "expected": "Cherry"
+        }
+      ]
+    }
+  ]
+}
