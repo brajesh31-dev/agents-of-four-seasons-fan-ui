@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "component": "season-leaf-almanac",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "season-leaf-almanac.js",
+    "style": "season-leaf-almanac.css",
+    "art": "assets/season-leaf-almanac.webp",
+    "sha256": {
+      "index.html": "298be2fd174c9af64992ecfa0c802b426d2d059aba4a532bf99d3358e6b5bcb9",
+      "season-leaf-almanac.js": "de304ec0a2c3d029e4a2acf16cffc5b0b8a285690411e32580f32204eb275135",
+      "season-leaf-almanac.css": "dc63a6c90e5e3f9f5f07bd9ed6acb1b8c5b25de63bbe6c5fd322c0c816947725"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-season-leaf-almanac",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#date",
+      "domType": "HTMLInputElement",
+      "event": "read on Apply",
+      "behavior": "Date field, defaults 2026-04-15",
+      "markupAttributes": {
+        "id": "date",
+        "type": "date",
+        "value": "2026-04-15"
+      }
+    },
+    {
+      "selector": "#apply",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Validate and commit",
+      "markupAttributes": {
+        "id": "apply"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore history, disabled when empty",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#seasons",
+      "domType": "HTMLDivElement",
+      "event": "generated click",
+      "behavior": "Four named seasonal buttons",
+      "markupAttributes": {
+        "id": "seasons",
+        "class": "seasons"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "Uppercase season + PAGE",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#seasonName",
+      "domType": "HTMLHeadingElement",
+      "state": "Season and agent",
+      "markupAttributes": {
+        "id": "seasonName"
+      }
+    },
+    {
+      "selector": "#months",
+      "domType": "HTMLParagraphElement",
+      "state": "Three calendar months",
+      "markupAttributes": {
+        "id": "months"
+      }
+    },
+    {
+      "selector": "#dateReadout",
+      "domType": "HTMLParagraphElement",
+      "state": "Selected ISO date",
+      "markupAttributes": {
+        "id": "dateReadout"
+      }
+    },
+    {
+      "selector": "#scene",
+      "domType": "HTMLDivElement",
+      "state": "Scene label and background position",
+      "markupAttributes": {
+        "id": "scene",
+        "class": "scene",
+        "role": "img"
+      }
+    },
+    {
+      "selector": "#folio",
+      "domType": "HTMLElement",
+      "state": "Background color",
+      "markupAttributes": {
+        "id": "folio",
+        "class": "folio"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Open, invalid, undo feedback",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "The closure has season index 0–3, current ISO date 2026-04-15 and history. Month 3–5 spring, 6–8 summer, 9–11 autumn, 12/1/2 winter. Card choice uses current model year and first month/day of that season. Apply validates YYYY-MM-DD by exact UTC roundtrip; only valid changes snapshot history. Undo pops model and redraws, disabled empty. Repeated valid selections still enter history. Four sprite quarters are original illustrated source, not code-only decoration.",
+  "boundary": "Simple Northern Hemisphere model only, not weather, practical gardening or actual contact. CSS references assets/season-leaf-almanac.webp; source-only held, no stripping/re-creating images or public package claim."
+}
