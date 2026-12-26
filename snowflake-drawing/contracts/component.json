@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "component": "snowflake-drawing",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "snowflake-drawing.js",
+    "style": "snowflake-drawing.css",
+    "art": "assets/snowflake-drawing.webp",
+    "sha256": {
+      "index.html": "23fc08ceef225bd00398a6fdaaf1aa1ccc7f6babc213393be8d71df90e0c8443",
+      "snowflake-drawing.js": "ac050e256d42b8cc531472e686710bf715fffc674f4cd7922609deee40b1f5bd",
+      "snowflake-drawing.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-snowflake-drawing",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#spokes",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "3–12 default6",
+      "markupAttributes": {
+        "id": "spokes",
+        "type": "range",
+        "min": "3",
+        "max": "12",
+        "value": "6"
+      }
+    },
+    {
+      "selector": "#length",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "10–38 default22",
+      "markupAttributes": {
+        "id": "length",
+        "type": "range",
+        "min": "10",
+        "max": "38",
+        "value": "22"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#flake",
+      "domType": "SVGSVGElement",
+      "state": "SVG circle plus n rotated groups",
+      "markupAttributes": {
+        "id": "flake",
+        "viewbox": "0 0 240 240",
+        "aria-label": "Decorative snowflake"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n SPOKES · b BRANCH",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Ranges spokes3–12 default6, branch10–38 default22. Replace SVG with circle centered120,120 radius110 and n g/path groups rotated i*360/n about 120,120. Each path central stroke and branches offset ±b,-b from 120,70; b is coordinate parameter not physical measured branch length. Text n SPOKES · b BRANCH. No export or weather inference.",
+  "boundary": "Original decorative radial paper design, no actual weather, crystals or physical measurement."
+}
