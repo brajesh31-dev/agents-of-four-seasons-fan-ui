@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "component": "autumn-leaf-sort",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "autumn-leaf-sort.js",
+    "style": "autumn-leaf-sort.css",
+    "art": "assets/autumn-leaf-sort.webp",
+    "sha256": {
+      "index.html": "6ec84709b462155e132744b204de96bc0937631600a20092be1693b204e98f02",
+      "autumn-leaf-sort.js": "8f7b96f35888d7cec54a0a9d8e627e544f96cbc44d90d5b78bb886057806fea1",
+      "autumn-leaf-sort.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-autumn-leaf-sort",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "All/Amber/Red/Gold",
+      "markupAttributes": {
+        "id": "color"
+      }
+    },
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "Name/Number",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#leaves",
+      "domType": "HTMLDivElement",
+      "state": "Filtered sorted literal cards",
+      "markupAttributes": {
+        "id": "leaves",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n PRINTS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Static records Maple print Red4, Oval print Amber2, Star print Gold7, Round print Red1. Color All/Amber/Red/Gold filters exactly; Name localeCompare, Number asc. Filter creates new array before sorting; source records unchanged. Render joined name · color · number. Summary visible count, no edit/storage.",
+  "boundary": "Fictional decorative sample cards, no real leaf collection, taxonomy or data."
+}
