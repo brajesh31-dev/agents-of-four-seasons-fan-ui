@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "component": "season-border-print",
+  "scenario": "checks scale",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "DOTS \u00b7 16 PX"
+    },
+    {
+      "kind": "value",
+      "selector": "#scale",
+      "expected": "16"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#scale",
+        "value": "24"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DOTS \u00b7 24 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Checks"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CHECKS \u00b7 24 PX"
+        },
+        {
+          "kind": "value",
+          "selector": "#scale",
+          "expected": "24"
+        },
+        {
+          "kind": "value",
+          "selector": "#motif",
+          "expected": "Checks"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#scale",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CHECKS \u00b7 8 PX"
+        },
+        {
+          "kind": "value",
+          "selector": "#scale",
+          "expected": "8"
+        }
+      ]
+    }
+  ]
+}
