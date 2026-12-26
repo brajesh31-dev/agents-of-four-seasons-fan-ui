@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "component": "leaf-silhouette",
+  "scenario": "Set width80 and height60, summary160 × 120 MOCK UNITS.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "110 × 140 MOCK UNITS"
+    },
+    {
+      "kind": "count",
+      "selector": "#leaf path",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#leaf line",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "80"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "160 × 140 MOCK UNITS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#height",
+        "value": "60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "160 × 120 MOCK UNITS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#leaf path",
+          "attribute": "d",
+          "expected": "M130 40 Q210 100 130 160 Q50 100 130 40"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "25"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50 × 120 MOCK UNITS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#height",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50 × 60 MOCK UNITS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
