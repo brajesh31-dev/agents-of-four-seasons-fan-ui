@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "component": "washi-swatches",
+  "scenario": "all same",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 DISTINCT INKS"
+    },
+    {
+      "kind": "count",
+      "selector": "#palette > .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "#ad506e"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DISTINCT INKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "#ad506e"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DISTINCT INKS"
+        },
+        {
+          "kind": "count",
+          "selector": "#palette > .card",
+          "expected": 3
+        },
+        {
+          "kind": "text",
+          "selector": "#palette > .card:nth-child(3) span",
+          "expected": "#AD506E"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DISTINCT INKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#palette > .card:first-child span",
+          "expected": "#000000"
+        }
+      ]
+    }
+  ]
+}
