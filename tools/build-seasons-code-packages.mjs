@@ -91,7 +91,7 @@ export function deterministicTarballs(files){
   return zlib.gzipSync(Buffer.concat(parts),{level:9});
 }
 
-const markdownCell=value=>String(value).replace(/\|/g,'\\|').replace(/\n/g,' ');
+export const markdownCell=value=>String(value).replace(/\\/g,'\\\\').replace(/\|/g,'\\|').replace(/[\r\n]/g,' ');
 function domTable(component){
   return ['| ID selector | Host element | Required value/type/options |','| --- | --- | --- |',
     ...component.requiredDOM.map(r=>{
