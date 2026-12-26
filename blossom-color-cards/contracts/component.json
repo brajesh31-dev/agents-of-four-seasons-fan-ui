@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "component": "blossom-color-cards",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "blossom-color-cards.js",
+    "style": "blossom-color-cards.css",
+    "art": "assets/blossom-color-cards.webp",
+    "sha256": {
+      "index.html": "fdc09a0471151f7e87d242199cb4067976198c01309849c4f27cf649d3e37081",
+      "blossom-color-cards.js": "8a337b3a2d8ec4ac557a98abecb8a3042b3e30259acefd2982f0048cefb6a010",
+      "blossom-color-cards.css": "38eea20b616a16545883993b1df44c84eacc5fdb5325f08fbdf0dd731767f5d1"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-blossom-color-cards",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#shade",
+      "domType": "HTMLSelectElement",
+      "event": "read on Add",
+      "behavior": "Pink/White/Peach",
+      "markupAttributes": {
+        "id": "shade"
+      }
+    },
+    {
+      "selector": "#stamp",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Add unless cap40",
+      "markupAttributes": {
+        "id": "stamp"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Pop last disabled empty",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#flowers",
+      "domType": "HTMLDivElement",
+      "state": "Labelled spans per stamp",
+      "markupAttributes": {
+        "id": "flowers",
+        "class": "flowers"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n BLOSSOMS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Array starts empty; Add appends selected Pink/White/Peach up to 40; at cap remains enabled but append ignored. Draw one labelled colored blossom span per stored value. Summary is aggregate count only, not numeric per-shade tally. Undo pops last and disables at zero. No clear/export, reload resets.",
+  "boundary": "Decorative botanical glyphs, no identification, cultivation or real dataset."
+}
