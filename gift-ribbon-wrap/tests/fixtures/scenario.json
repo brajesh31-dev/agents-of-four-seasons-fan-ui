@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "gift-ribbon-wrap",
+  "scenario": "maple gold",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "15% RIBBON"
+    },
+    {
+      "kind": "value",
+      "selector": "#width",
+      "expected": "15"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#paper",
+        "value": "#f1d1a1"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#paper",
+          "expected": "#f1d1a1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#b18848"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#color",
+          "expected": "#b18848"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "25"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25% RIBBON"
+        },
+        {
+          "kind": "value",
+          "selector": "#paper",
+          "expected": "#f1d1a1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "35"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "35% RIBBON"
+        },
+        {
+          "kind": "value",
+          "selector": "#width",
+          "expected": "35"
+        }
+      ]
+    }
+  ]
+}
