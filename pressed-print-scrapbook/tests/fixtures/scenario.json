@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "component": "pressed-print-scrapbook",
+  "scenario": "Add default then trimmed Paper study with Maple print; remove default and blank title ignored.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 PAGES"
+    },
+    {
+      "kind": "count",
+      "selector": "#pages .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#pages .card h3",
+          "expected": "Spring walk"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "  Paper study  "
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Maple print"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#pages .card:last-child h3",
+          "expected": "Paper study"
+        },
+        {
+          "kind": "text",
+          "selector": "#pages .card:last-child p",
+          "expected": "Maple print"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Remove Spring walk"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 PAGES"
+        },
+        {
+          "kind": "text",
+          "selector": "#pages .card h3",
+          "expected": "Paper study"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "   "
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 PAGES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
