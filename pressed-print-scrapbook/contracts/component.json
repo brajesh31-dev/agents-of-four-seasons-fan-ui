@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "pressed-print-scrapbook",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "pressed-print-scrapbook.js",
+    "style": "pressed-print-scrapbook.css",
+    "art": "assets/pressed-print-scrapbook.webp",
+    "sha256": {
+      "index.html": "9d268463b4a0d846411fee21b777557282365ba27bc66f3da1af3a3fcb8bd8d3",
+      "pressed-print-scrapbook.js": "3c355b159260f0fc63aada7b55600ea8f32d3971c2281338c7e4b82dc68fed4d",
+      "pressed-print-scrapbook.css": "a56b26d303690b1789454eed82350d5548a5bd59dce48d7f8131dbfdcfe732e4"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-pressed-print-scrapbook",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "event": "read on Add",
+      "behavior": "maxlength40 default Spring walk",
+      "markupAttributes": {
+        "id": "title",
+        "maxlength": "40",
+        "value": "Spring walk"
+      }
+    },
+    {
+      "selector": "#motif",
+      "domType": "HTMLSelectElement",
+      "event": "read on Add",
+      "behavior": "Cherry print/Fern print/Maple print/Snow print",
+      "markupAttributes": {
+        "id": "motif"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Append trimmed nonempty title",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#pages",
+      "domType": "HTMLDivElement",
+      "event": "generated click",
+      "behavior": "Remove current row",
+      "markupAttributes": {
+        "id": "pages",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#pages",
+      "domType": "HTMLDivElement",
+      "state": "Literal title/motif cards with named Remove",
+      "markupAttributes": {
+        "id": "pages",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n PAGES",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Closure empty array. Title default Spring walk native maxlength40, selected Cherry print/Fern print/Maple print/Snow print. Add trims nonempty title then appends {n,m}; duplicates allowed, field not cleared, no cap on record count. Draw cards literal title/motif and named Remove title; remove splices captured current index and redraws. Duplicate labels can be ambiguous; each button removes its own row. Summary n PAGES. Blank ignored without status; no undo/export/persistence.",
+  "boundary": "Fictional stationery only, no private journal, protected text, plant collection, specimen handling or gardening advice."
+}
