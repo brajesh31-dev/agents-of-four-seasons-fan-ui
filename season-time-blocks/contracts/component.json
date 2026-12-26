@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "component": "season-time-blocks",
+  "baselineCommit": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "source": {
+    "entry": "index.html",
+    "script": "season-time-blocks.js",
+    "style": "season-time-blocks.css",
+    "art": "assets/season-time-blocks.webp",
+    "sha256": {
+      "index.html": "6feb915e9fec9d6bb060d5ece49807b1223d13cdfb28f3c3e397c9e0227a6fb8",
+      "season-time-blocks.js": "8278ccdc7e08e6aae2bfc3250ccaeb4f711a85fe5dc6d81259d51f6072705698",
+      "season-time-blocks.css": "1edab471a0ad84fded04e5ddb895e18f5c42a7a591e89df51a522a103bc1a7be"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/fourseasons-season-time-blocks",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Decorate 0–90 step15 default30",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "step": "15",
+        "value": "30"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Craft 0–90 step15 default30",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "step": "15",
+        "value": "30"
+      }
+    },
+    {
+      "selector": "#c",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Tea 0–90 step15 default15",
+      "markupAttributes": {
+        "id": "c",
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "step": "15",
+        "value": "15"
+      }
+    },
+    {
+      "selector": "#d",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Letters 0–90 step15 default15",
+      "markupAttributes": {
+        "id": "d",
+        "type": "range",
+        "min": "0",
+        "max": "90",
+        "step": "15",
+        "value": "15"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#blocks",
+      "domType": "HTMLDivElement",
+      "state": "Four cards with current minutes",
+      "markupAttributes": {
+        "id": "blocks",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "MIN LEFT or MIN OVER",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Four native ranges 0–90 step15 default 30,30,15,15. Read all on input, create Decorate/Craft/Tea/Letters cards with minutes; sum <=120 gives remaining MIN LEFT, else excess MIN OVER. Exact full 0 MIN LEFT. Independent sliders allow over-allocation instead of clamping or rejection. No commit, actual schedule or timer.",
+  "boundary": "Illustrative minute budget only, no operational event timing or time management commitment."
+}
