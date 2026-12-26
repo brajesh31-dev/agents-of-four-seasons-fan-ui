@@ -1,0 +1,54 @@
+{
+  "component": "washi-swatches",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-washi-swatches",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#ad506e"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#587c4e"
+      }
+    },
+    "c": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#b18848"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "palette": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "washi-swatches.js",
+  "illustration": "assets/washi-swatches.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
