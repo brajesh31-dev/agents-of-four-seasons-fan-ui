@@ -1,0 +1,60 @@
+{
+  "component": "season-border-print",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-season-border-print",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "motif": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Dots",
+          "label": "Dots"
+        },
+        {
+          "value": "Stripes",
+          "label": "Stripes"
+        },
+        {
+          "value": "Checks",
+          "label": "Checks"
+        }
+      ]
+    },
+    "scale": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "8",
+        "max": "30",
+        "value": "16"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "frame": {
+      "tag": "div",
+      "attributes": {
+        "class": "frame"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "season-border-print.js",
+  "illustration": "assets/season-border-print.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
