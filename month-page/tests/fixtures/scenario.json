@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "component": "month-page",
+  "scenario": "Select Day 29 in February 2028; Next displays March with 31 days and no selected day.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "29 DAYS"
+    },
+    {
+      "kind": "value",
+      "selector": "#month",
+      "expected": "2028-02"
+    },
+    {
+      "kind": "text",
+      "selector": "#selected",
+      "expected": "Choose a day"
+    },
+    {
+      "kind": "count",
+      "selector": "#calendar button",
+      "expected": 29
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Day 29"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#selected",
+          "expected": "2028-02-29"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#calendar button[aria-label=\"Day 29\"]",
+          "attribute": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "31 DAYS"
+        },
+        {
+          "kind": "value",
+          "selector": "#month",
+          "expected": "2028-03"
+        },
+        {
+          "kind": "text",
+          "selector": "#selected",
+          "expected": "Choose a day"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#month",
+        "value": "2026-02"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "28 DAYS"
+        },
+        {
+          "kind": "count",
+          "selector": "#calendar button",
+          "expected": 28
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
