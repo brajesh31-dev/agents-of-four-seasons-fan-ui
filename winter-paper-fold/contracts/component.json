@@ -1,0 +1,61 @@
+{
+  "component": "winter-paper-fold",
+  "baseline": "e28d0d8371c85f38c84181299d3fe2ae67cbf372",
+  "package": "@brajesh31-dev/fourseasons-winter-paper-fold",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "height": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "100",
+        "value": "55"
+      }
+    },
+    "shade": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#dcd9f1",
+          "label": "Frost"
+        },
+        {
+          "value": "#f2d9e0",
+          "label": "Cherry"
+        },
+        {
+          "value": "#e4e9d6",
+          "label": "Green"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "fold": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 240 200",
+        "aria-label": "Decorative card fold"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "winter-paper-fold.js",
+  "illustration": "assets/winter-paper-fold.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
