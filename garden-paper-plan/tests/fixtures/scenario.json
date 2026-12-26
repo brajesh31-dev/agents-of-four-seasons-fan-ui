@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-paper-plan",
+  "scenario": "Fill plot1 Cherry and plot3 Maple; overwrite plot1 Maple still two; set Empty then clear all.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 FILLED"
+    },
+    {
+      "kind": "count",
+      "selector": "#plots button",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Plot 1 Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 FILLED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#plots button:first-child",
+          "attribute": "aria-label",
+          "expected": "Plot 1 Cherry"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Maple"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Plot 3 Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Plot 1 Cherry"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Empty"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Plot 1 Maple"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 FILLED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
