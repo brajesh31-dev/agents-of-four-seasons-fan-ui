@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "component": "season-leaf-almanac",
+  "scenario": "Choose Autumn, apply 2027-02-14, then undo and check both dates and summary.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "SPRING PAGE"
+    },
+    {
+      "kind": "value",
+      "selector": "#date",
+      "expected": "2026-04-15"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#seasons button",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Autumn · Nadeshiko"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "AUTUMN PAGE"
+        },
+        {
+          "kind": "value",
+          "selector": "#date",
+          "expected": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#date",
+        "value": "2027-02-14"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "AUTUMN PAGE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#apply"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "WINTER PAGE"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#scene",
+          "attribute": "aria-label",
+          "expected": "Rosei in Winter garden"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "AUTUMN PAGE"
+        },
+        {
+          "kind": "value",
+          "selector": "#date",
+          "expected": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SPRING PAGE"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
